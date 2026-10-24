@@ -1,0 +1,53 @@
+# 대회 데이터 (재배포 금지 · 용량)
+data/raw/*
+data/interim/*
+data/labels/
+!data/raw/.gitkeep
+!data/raw/ARCHIVE.md
+!data/interim/.gitkeep
+*.jsonl
+*.jsonl.gz
+*.csv.gz
+
+# 제출 산출물
+submit.zip
+submit/model/*
+!submit/model/.gitkeep
+output/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# 로컬 모델 캐시
+models/
+.cache/
+
+# 에디터/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# gstack 로컬 런타임 상태 (토큰 포함)
+.gstack/
+
+# 제출 zip (스크립트로 생성)
+submit*.zip
+
+# 법령 인덱스는 build_law_index.py로 재생성 (배포 데이터 파생물)
+data/interim/law_index.json
+submit/model/law_index.json
+
+# 항목별 F1 탐침 zip (scripts/make_probes.py로 재생성)
+probes/
+
+# wf_runner.py default scratch folder
+scratchpad/
